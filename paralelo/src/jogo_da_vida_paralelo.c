@@ -213,7 +213,14 @@ int main(int argc, char *argv[]) {
   fclose(entrada_fp);
   entrada_fp = NULL;
 
+  Temporizador tempo_total;
+  iniciarTemporizador(&tempo_total);
+
   char **mundo_final = aplicar_jogo_da_vida(mundo, n_threads);
+
+  finalizarTemporizador(&tempo_total);
+  printf("Tempo total de execução:\n");
+  imprimirTempos(&tempo_total);
 
   FILE *saida_fp = fopen("output/saida.txt", "w");
 

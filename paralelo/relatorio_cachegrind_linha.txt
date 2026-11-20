@@ -1,0 +1,355 @@
+--------------------------------------------------------------------------------
+-- Metadata
+--------------------------------------------------------------------------------
+Invocation:       /usr/bin/cg_annotate --auto=yes cachegrind.out
+Command:          ./jogo_da_vida_paralelo 4
+Events recorded:  Ir
+Events shown:     Ir
+Event sort order: Ir
+Threshold:        0.1%
+Annotation:       on
+
+--------------------------------------------------------------------------------
+-- Summary
+--------------------------------------------------------------------------------
+Ir_________________ 
+
+32,464,481 (100.0%)  PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+-- File:function summary
+--------------------------------------------------------------------------------
+  Ir_______________________  file:function
+
+< 31,515,003 (97.1%, 97.1%)  /home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c:
+  27,316,000 (84.1%)           get_quantidade_vizinho
+   4,176,681 (12.9%)           worker
+
+<    185,177  (0.6%, 97.6%)  ./stdio-common/./stdio-common/vfprintf-internal.c:
+      92,826  (0.3%)           __printf_buffer
+      92,351  (0.3%)           __vfprintf_internal
+
+<    101,477  (0.3%, 98.0%)  ./stdio-common/./stdio-common/vfprintf-process-arg.c:__printf_buffer
+
+<     85,990  (0.3%, 98.2%)  ./stdio-common/./stdio-common/Xprintf_buffer_write.c:__printf_buffer_write
+
+<     56,063  (0.2%, 98.4%)  ./elf/./elf/dl-tunables.c:
+      54,920  (0.2%)           __GI___tunables_init
+
+<     50,039  (0.2%, 98.6%)  ./stdio-common/./stdio-common/printf_buffer_to_file.c:
+      34,634  (0.1%)           __printf_buffer_to_file_done
+
+<     41,600  (0.1%, 98.7%)  ./nptl/./nptl/pthread_barrier_wait.c:pthread_barrier_wait@@GLIBC_2.34
+
+<     36,750  (0.1%, 98.8%)  ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S:
+      36,708  (0.1%)           __strchrnul_avx2
+
+--------------------------------------------------------------------------------
+-- Function:file summary
+--------------------------------------------------------------------------------
+  Ir_______________________  function:file
+
+> 27,316,000 (84.1%, 84.1%)  get_quantidade_vizinho:/home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c
+
+>  4,176,681 (12.9%, 97.0%)  worker:/home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c
+
+>    206,865  (0.6%, 97.6%)  __printf_buffer:
+     101,477  (0.3%)           ./stdio-common/./stdio-common/vfprintf-process-arg.c
+      92,826  (0.3%)           ./stdio-common/./stdio-common/vfprintf-internal.c
+
+>     92,351  (0.3%, 97.9%)  __vfprintf_internal:./stdio-common/./stdio-common/vfprintf-internal.c
+
+>     91,789  (0.3%, 98.2%)  __printf_buffer_write:
+      85,990  (0.3%)           ./stdio-common/./stdio-common/Xprintf_buffer_write.c
+
+>     61,199  (0.2%, 98.4%)  __GI___tunables_init:
+      54,920  (0.2%)           ./elf/./elf/dl-tunables.c
+
+>     51,200  (0.2%, 98.6%)  pthread_barrier_wait@@GLIBC_2.34:
+      41,600  (0.1%)           ./nptl/./nptl/pthread_barrier_wait.c
+
+>     36,708  (0.1%, 98.7%)  __strchrnul_avx2:./string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+
+>     34,639  (0.1%, 98.8%)  __printf_buffer_to_file_done:
+      34,634  (0.1%)           ./stdio-common/./stdio-common/printf_buffer_to_file.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./elf/./elf/dl-tunables.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./elf/./elf/dl-tunables.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./nptl/./nptl/pthread_barrier_wait.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./nptl/./nptl/pthread_barrier_wait.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/Xprintf_buffer_write.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/Xprintf_buffer_write.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/printf_buffer_to_file.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/printf_buffer_to_file.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/vfprintf-internal.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/vfprintf-internal.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/vfprintf-process-arg.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/vfprintf-process-arg.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+
+--------------------------------------------------------------------------------
+-- Annotated source file: /home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c
+--------------------------------------------------------------------------------
+Ir_______________ 
+
+-- line 23 ----------------------------------------
+        .          
+        .          typedef struct {
+        .            int id;
+        .            int inicio;
+        .            int fim;
+        .            Simulacao *simulacao;
+        .          } ThreadArgs;
+        .          
+  576,600  (1.8%)  int get_quantidade_vizinho(char **mundo, int linha, int coluna) {
+   96,100  (0.3%)    const int LIMITE = 3;
+        .          
+  288,300  (0.9%)    int pos_linha = linha - 1;
+        .          
+   96,100  (0.3%)    int qtd_vizinhos = 0;
+        .          
+1,714,300  (5.3%)    for (int i = 0; i < LIMITE; i++) {
+  864,900  (2.7%)      int pos_coluna = coluna - 1;
+        .          
+  576,600  (1.8%)      if (pos_linha < 0) {
+    3,100  (0.0%)        pos_linha++;
+    3,100  (0.0%)        continue;
+        .              }
+        .          
+  855,600  (2.6%)      if (pos_linha >= L) {
+    3,100  (0.0%)        break;
+        .              }
+        .          
+4,795,700 (14.8%)      for (int j = 0; j < LIMITE; j++) {
+3,403,800 (10.5%)        if (pos_linha == linha && pos_coluna == coluna) {
+   96,100  (0.3%)          pos_coluna++;
+   96,100  (0.3%)          continue;
+        .                }
+        .          
+3,723,700 (11.5%)        if (pos_coluna < 0 || pos_coluna >= C) {
+   18,200  (0.1%)          pos_coluna++;
+   18,200  (0.1%)          continue;
+        .                }
+        .          
+8,784,000 (27.1%)        qtd_vizinhos += mundo[pos_linha][pos_coluna];
+        .          
+  732,000  (2.3%)        pos_coluna++;
+        .              }
+        .          
+  282,100  (0.9%)      pos_linha++;
+        .            }
+        .          
+   96,100  (0.3%)    return qtd_vizinhos;
+  192,200  (0.6%)  }
+        .          
+       20  (0.0%)  void *worker(void *arg) {
+        8  (0.0%)    ThreadArgs *threads_args = (ThreadArgs *)arg;
+       12  (0.0%)    Simulacao *simulacao = threads_args->simulacao;
+        .          
+       12  (0.0%)    int inicio = threads_args->inicio;
+       12  (0.0%)    int fim = threads_args->fim;
+        .          
+    1,620  (0.0%)    for (int geracao = 0; geracao < N_GEN; geracao++) {
+        .          
+   14,800  (0.0%)      for (int i = inicio; i < fim; i++) {
+  399,900  (1.2%)        for (int j = 0; j < C; j++) {
+        .                  int quantidade_vizinhos =
+  768,800  (2.4%)              get_quantidade_vizinho(simulacao->mundo_anterior, i, j);
+        .          
+1,249,300  (3.8%)          int celula = simulacao->mundo_anterior[i][j];
+        .          
+  192,200  (0.6%)          int proximo_estado = celula;
+        .          
+        .                  // Se a celula é 0 ela ta morta
+  192,200  (0.6%)          if (celula == MORTA) {
+        .                    // Se uma célula morta possui exatamente três vizinhas vivas, ela vira
+        .                    // uma célula viva;
+  186,098  (0.6%)            if (quantidade_vizinhos == 3) {
+      676  (0.0%)              proximo_estado = VIVA;
+        .                    }
+        .                  } else {
+        .                    /*
+        .                    se a celula ta viva faça:
+        .                    Se uma célula viva possui menos que duas vizinhas vivas, ela morre;
+        .                Se uma célula viva possui mais que três vizinhas vivas,
+        .                    ela morre.*/
+        .          
+   11,666  (0.0%)            if (quantidade_vizinhos < 2 || quantidade_vizinhos > 3) {
+      345  (0.0%)              proximo_estado = MORTA;
+        .                    }
+        .                  }
+        .          
+1,153,200  (3.6%)          simulacao->mundo_novo[i][j] = proximo_estado;
+        .                }
+        .              }
+        .          
+    1,600  (0.0%)      pthread_barrier_wait(&simulacao->barreira);
+        .          
+    1,600  (0.0%)      if (threads_args->id == 0) {
+      300  (0.0%)        char **temp = simulacao->mundo_anterior;
+      400  (0.0%)        simulacao->mundo_anterior = simulacao->mundo_novo;
+      300  (0.0%)        simulacao->mundo_novo = temp;
+        .              }
+        .          
+    1,600  (0.0%)      pthread_barrier_wait(&simulacao->barreira);
+        .            }
+        .          
+        4  (0.0%)    return NULL;
+        8  (0.0%)  }
+        .          
+       12  (0.0%)  char **aplicar_jogo_da_vida(char **mundo, int n_threads) {
+        .          
+       35  (0.0%)    pthread_t threads[n_threads];
+        .          
+       66  (0.0%)    ThreadArgs threads_args[n_threads];
+        .          
+        4  (0.0%)    const int TAM_POR_THREAD = L / n_threads;
+        .          
+        4  (0.0%)    int resto = L % n_threads;
+        .          
+       35  (0.0%)    int sizes[n_threads];
+        .          
+       21  (0.0%)    for (int i = 0; i < n_threads; i++) {
+       20  (0.0%)      sizes[i] = TAM_POR_THREAD;
+        .            }
+        .          
+        2  (0.0%)    if (resto > 0) {
+       17  (0.0%)      for (int i = 0; i < resto; i++) {
+       27  (0.0%)        sizes[i] += 1;
+        .              }
+        .            }
+        .          
+        .            Simulacao simulacao;
+        .          
+        2  (0.0%)    simulacao.mundo_anterior = mundo;
+        6  (0.0%)    simulacao.mundo_novo = criar_matriz(L, C);
+        .          
+        7  (0.0%)    pthread_barrier_init(&simulacao.barreira, NULL, n_threads);
+        .          
+        2  (0.0%)    threads_args[0].id = 0;
+        2  (0.0%)    threads_args[0].inicio = 0;
+        4  (0.0%)    threads_args[0].fim = sizes[0];
+        3  (0.0%)    threads_args[0].simulacao = &simulacao;
+        .          
+       17  (0.0%)    for (int i = 1; i < n_threads; i++) {
+       30  (0.0%)      threads_args[i].id = i;
+       63  (0.0%)      threads_args[i].inicio = threads_args[i - 1].fim;
+       75  (0.0%)      threads_args[i].fim = threads_args[i].inicio + sizes[i];
+       33  (0.0%)      threads_args[i].simulacao = &simulacao;
+        .            }
+        .          
+       21  (0.0%)    for (int i = 0; i < n_threads; i++) {
+       72  (0.0%)      pthread_create(&threads[i], NULL, worker, &threads_args[i]);
+        .            }
+        .          
+       21  (0.0%)    for (int i = 0; i < n_threads; i++) {
+       28  (0.0%)      pthread_join(threads[i], NULL);
+        .            }
+        .          
+        5  (0.0%)    liberar_matriz(simulacao.mundo_novo, L);
+        4  (0.0%)    pthread_barrier_destroy(&simulacao.barreira);
+        .          
+        2  (0.0%)    return simulacao.mundo_anterior;
+        6  (0.0%)  }
+        .          
+        9  (0.0%)  int main(int argc, char *argv[]) {
+        2  (0.0%)    if (argc != 2) {
+        .              printf("Faltou passar a quantidade [N] de threads!\n");
+        .              return 1;
+        .            }
+        .          
+        6  (0.0%)    int n_threads = atoi(argv[1]);
+        .          
+        2  (0.0%)    if (n_threads <= 0) {
+        .              printf("A quantidade de threads deve ser positiva!\n");
+        .              return 1;
+        .            }
+        .          
+        6  (0.0%)    FILE *entrada_fp = fopen("input/entrada.txt", "r");
+        .          
+        7  (0.0%)    fscanf(entrada_fp, "%d", &N_GEN);
+        7  (0.0%)    fscanf(entrada_fp, "%d", &L);
+        7  (0.0%)    fscanf(entrada_fp, "%d", &C);
+        7  (0.0%)    fscanf(entrada_fp, "%d", &N);
+        .          
+        6  (0.0%)    char **mundo = criar_matriz(L, C);
+        .          
+      145  (0.0%)    for (int i = 0; i < N; i++) {
+        .              int l_aux, c_aux;
+        .          
+      245  (0.0%)      fscanf(entrada_fp, "%d", &l_aux);
+      245  (0.0%)      fscanf(entrada_fp, "%d", &c_aux);
+        .          
+      350  (0.0%)      mundo[l_aux][c_aux] = VIVA;
+        .            }
+        .          
+        3  (0.0%)    fclose(entrada_fp);
+        1  (0.0%)    entrada_fp = NULL;
+        .          
+        .            Temporizador tempo_total;
+        3  (0.0%)    iniciarTemporizador(&tempo_total);
+        .          
+        6  (0.0%)    char **mundo_final = aplicar_jogo_da_vida(mundo, n_threads);
+        .          
+        3  (0.0%)    finalizarTemporizador(&tempo_total);
+        3  (0.0%)    printf("Tempo total de execução:\n");
+        3  (0.0%)    imprimirTempos(&tempo_total);
+        .          
+        6  (0.0%)    FILE *saida_fp = fopen("output/saida.txt", "w");
+        .          
+      129  (0.0%)    for (int i = 0; i < L; i++) {
+    3,999  (0.0%)      for (int j = 0; j < C; j++) {
+   16,337  (0.1%)        fprintf(saida_fp, "%d ", mundo_final[i][j]);
+        .              }
+        .          
+      124  (0.0%)      fprintf(saida_fp, "\n");
+        .            }
+        .          
+        5  (0.0%)    liberar_matriz(mundo_final, L);
+        .          
+        3  (0.0%)    fclose(saida_fp);
+        1  (0.0%)    saida_fp = NULL;
+        .          
+        1  (0.0%)    return 0;
+        5  (0.0%)  
+
+--------------------------------------------------------------------------------
+-- Annotation summary
+--------------------------------------------------------------------------------
+Ir________________ 
+
+31,515,003 (97.1%)    annotated: files known & above threshold & readable, line numbers known
+         0            annotated: files known & above threshold & readable, line numbers unknown
+         0          unannotated: files known & above threshold & two or more non-identical
+   557,096  (1.7%)  unannotated: files known & above threshold & unreadable 
+   380,395  (1.2%)  unannotated: files known & below threshold
+    11,987  (0.0%)  unannotated: files unknown
+

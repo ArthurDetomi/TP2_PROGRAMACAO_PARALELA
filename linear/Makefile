@@ -28,7 +28,7 @@ SRC=$(wildcard $(SRC_DIR)/*.c) $(wildcard $(SRC_DIR)/**/*.c)
 OBJ_DIR=obj
 OBJ=$(patsubst $(SRC_DIR)/%.c, $(OBJ_DIR)/%.o, $(SRC))
 OBJ_SUB_DIRS=$(sort $(dir $(OBJ)))
-EXE=jogo_da_vida_paralelo
+EXE=jogo_da_vida_linear
 
 OUTPUT_DIR=output
 

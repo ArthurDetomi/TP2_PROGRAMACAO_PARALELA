@@ -1,3 +1,6 @@
+#include "../include/matrix_util.h"
+#include "../include/tempo.h"
+
 #include <stdio.h>
 
 #include <stdlib.h>
@@ -8,45 +11,6 @@
 int N_GEN;
 int L, C;
 int N;
-
-void verificar_alocacao(void *p) {
-  if (p == NULL) {
-    fprintf(stderr, "Falha ao alocar memória!\n");
-    exit(EXIT_FAILURE);
-  }
-}
-
-char **criar_matriz(int l, int c) {
-  char **matriz = (char **)malloc(l * sizeof(char *));
-
-  verificar_alocacao(matriz);
-
-  for (int i = 0; i < l; i++) {
-    matriz[i] = calloc(c, sizeof(char));
-    verificar_alocacao(matriz[i]);
-  }
-
-  return matriz;
-}
-
-char **copiar_matriz(int linhas, int colunas, char **matriz) {
-  char **nova_matriz = criar_matriz(linhas, colunas);
-
-  for (int i = 0; i < linhas; i++) {
-    for (int j = 0; j < colunas; j++) {
-      nova_matriz[i][j] = matriz[i][j];
-    }
-  }
-
-  return nova_matriz;
-}
-
-void liberar_matriz(char **matriz, int linhas) {
-  for (int i = 0; i < linhas; i++) {
-    free(matriz[i]);
-  }
-  free(matriz);
-}
 
 int get_quantidade_vizinho(char **mundo, int linha, int coluna) {
   const int LIMITE = 3;
@@ -146,7 +110,14 @@ int main() {
   fclose(entrada_fp);
   entrada_fp = NULL;
 
+  Temporizador tempo_total;
+  iniciarTemporizador(&tempo_total);
+
   aplicar_jogo_da_vida(mundo);
+
+  finalizarTemporizador(&tempo_total);
+  printf("Tempo total de execução:\n");
+  imprimirTempos(&tempo_total);
 
   FILE *saida_fp = fopen("output/saida.txt", "w");
 

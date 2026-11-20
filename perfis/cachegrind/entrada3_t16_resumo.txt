@@ -1,0 +1,445 @@
+--------------------------------------------------------------------------------
+-- Metadata
+--------------------------------------------------------------------------------
+Invocation:       /usr/bin/cg_annotate cachegrind.out
+I1 cache:         32768 B, 64 B, 8-way associative
+D1 cache:         32768 B, 64 B, 8-way associative
+LL cache:         16777216 B, 64 B, direct-mapped
+Command:          ./jogo_da_vida_paralelo 16
+Events recorded:  Ir I1mr ILmr Dr D1mr DLmr Dw D1mw DLmw
+Events shown:     Ir I1mr ILmr Dr D1mr DLmr Dw D1mw DLmw
+Event sort order: Ir I1mr ILmr Dr D1mr DLmr Dw D1mw DLmw
+Threshold:        0.1%
+Annotation:       on
+
+--------------------------------------------------------------------------------
+-- Summary
+--------------------------------------------------------------------------------
+Ir_________________ I1mr__________ ILmr__________ Dr_________________ D1mr__________ DLmr__________ Dw________________ D1mw__________ DLmw__________ 
+
+30,273,832 (100.0%) 2,060 (100.0%) 1,909 (100.0%) 16,151,703 (100.0%) 3,427 (100.0%) 1,194 (100.0%) 2,070,847 (100.0%) 1,742 (100.0%) 1,154 (100.0%)  PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+-- File:function summary
+--------------------------------------------------------------------------------
+  Ir_______________________ I1mr____________ ILmr____________ Dr_______________________ D1mr______________ DLmr______________ Dw______________________ D1mw______________ DLmw____________  file:function
+
+< 27,247,883 (90.0%, 90.0%) 47 (2.3%,  2.3%) 44 (2.3%,  2.3%) 15,433,054 (95.6%, 95.6%) 893 (26.1%, 26.1%)   0  (0.0%,  0.0%) 1,561,952 (75.4%, 75.4%) 439 (25.2%, 25.2%)  0 (0.0%,  0.0%)  /home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c:
+  23,611,880 (78.0%)         3 (0.1%)         2 (0.1%)        13,581,360 (84.1%)        182  (5.3%)          0                1,144,320 (55.3%)        289 (16.6%)         0                  get_quantidade_vizinho
+   3,545,517 (11.7%)         6 (0.3%)         6 (0.3%)         1,813,260 (11.2%)        684 (20.0%)          0                  413,076 (19.9%)        147  (8.4%)         0                  worker
+      88,528  (0.3%)        16 (0.8%)        14 (0.7%)            37,777  (0.2%)         23  (0.7%)          0                    4,421  (0.2%)          2  (0.1%)         0                  main
+
+<    788,273  (2.6%, 92.6%) 28 (1.4%,  3.6%) 28 (1.5%,  3.8%)    217,557  (1.3%, 96.9%)   7  (0.2%, 26.3%)   5  (0.4%,  0.4%)   184,792  (8.9%, 84.3%)  82  (4.7%, 29.9%) 80 (6.9%,  6.9%)  ./stdio-common/./stdio-common/vfprintf-internal.c:
+     394,962  (1.3%)        20 (1.0%)        20 (1.0%)            98,744  (0.6%)          7  (0.2%)          5  (0.4%)          106,948  (5.2%)         82  (4.7%)        80 (6.9%)           __printf_buffer
+     393,311  (1.3%)         8 (0.4%)         8 (0.4%)           118,813  (0.7%)          0                  0                   77,844  (3.8%)          0                 0                  __vfprintf_internal
+
+<    432,178  (1.4%, 94.0%) 27 (1.3%,  5.0%) 20 (1.0%,  4.8%)     90,628  (0.6%, 97.5%)   0  (0.0%, 26.3%)   0  (0.0%,  0.4%)    61,712  (3.0%, 87.3%)   0  (0.0%, 29.9%)  0 (0.0%,  6.9%)  ./stdio-common/./stdio-common/vfprintf-process-arg.c:__printf_buffer
+
+<    366,089  (1.2%, 95.2%)  3 (0.1%,  5.1%)  3 (0.2%,  5.0%)    111,058  (0.7%, 98.1%)   0  (0.0%, 26.3%)   0  (0.0%,  0.4%)    69,924  (3.4%, 90.7%)  16  (0.9%, 30.8%) 16 (1.4%,  8.3%)  ./stdio-common/./stdio-common/Xprintf_buffer_write.c:__printf_buffer_write
+
+<    213,159  (0.7%, 95.9%)  9 (0.4%,  5.5%)  9 (0.5%,  5.4%)     61,490  (0.4%, 98.5%)   0  (0.0%, 26.3%)   0  (0.0%,  0.4%)    36,895  (1.8%, 92.5%)   0  (0.0%, 30.8%)  0 (0.0%,  8.3%)  ./stdio-common/./stdio-common/printf_buffer_to_file.c:
+     147,500  (0.5%)         3 (0.1%)         3 (0.2%)            45,068  (0.3%)          0                  0                   24,582  (1.2%)          0                 0                  __printf_buffer_to_file_done
+      45,102  (0.1%)         1 (0.0%)         1 (0.1%)            16,400  (0.1%)          0                  0                    8,200  (0.4%)          0                 0                  __printf_buffer_to_file_switch
+
+<    156,336  (0.5%, 96.5%)  6 (0.3%,  5.8%)  4 (0.2%,  5.7%)     16,458  (0.1%, 98.6%)   3  (0.1%, 26.3%)   3  (0.3%,  0.7%)         0  (0.0%, 92.5%)   0  (0.0%, 30.8%)  0 (0.0%,  8.3%)  ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S:
+     156,294  (0.5%)         2 (0.1%)         2 (0.1%)            16,452  (0.1%)          2  (0.1%)          2  (0.2%)                0                  0                 0                  __strchrnul_avx2
+
+<    132,139  (0.4%, 96.9%) 12 (0.6%,  6.4%)  8 (0.4%,  6.1%)     16,635  (0.1%, 98.7%)   2  (0.1%, 26.4%)   1  (0.1%,  0.8%)     8,361  (0.4%, 92.9%)  90  (5.2%, 36.0%) 90 (7.8%, 16.1%)  ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:
+     131,536  (0.4%)         3 (0.1%)         3 (0.2%)            16,492  (0.1%)          0                  0                    8,264  (0.4%)         63  (3.6%)        63 (5.5%)           __memcpy_avx_unaligned_erms
+
+<    110,592  (0.4%, 97.3%)  4 (0.2%,  6.6%)  4 (0.2%,  6.3%)     20,480  (0.1%, 98.9%)   0  (0.0%, 26.4%)   0  (0.0%,  0.8%)    45,056  (2.2%, 95.1%)   0  (0.0%, 36.0%)  0 (0.0%, 16.1%)  ./stdio-common/./stdio-common/fprintf.c:fprintf
+
+<    103,920  (0.3%, 97.6%)  4 (0.2%,  6.8%)  4 (0.2%,  6.5%)      8,304  (0.1%, 98.9%)   1  (0.0%, 26.4%)   1  (0.1%,  0.8%)     4,192  (0.2%, 95.3%)   0  (0.0%, 36.0%)  0 (0.0%, 16.1%)  ./stdio-common/./stdio-common/_itoa.c:_itoa_word
+
+<     92,818  (0.3%, 97.9%)  3 (0.1%,  6.9%)  3 (0.2%,  6.7%)     37,971  (0.2%, 99.1%)   0  (0.0%, 26.4%)   0  (0.0%,  0.8%)    16,876  (0.8%, 96.1%)   0  (0.0%, 36.0%)  0 (0.0%, 16.1%)  ./nptl/./nptl/libc-cleanup.c:
+      54,847  (0.2%)         2 (0.1%)         2 (0.1%)            16,876  (0.1%)          0                  0                   12,657  (0.6%)          0                 0                  __libc_cleanup_push_defer
+      37,971  (0.1%)         1 (0.0%)         1 (0.1%)            21,095  (0.1%)          0                  0                    4,219  (0.2%)          0                 0                  __libc_cleanup_pop_restore
+
+<     78,147  (0.3%, 98.2%)  3 (0.1%,  7.1%)  2 (0.1%,  6.8%)     20,565  (0.1%, 99.3%)   0  (0.0%, 26.4%)   0  (0.0%,  0.8%)         0  (0.0%, 96.1%)   0  (0.0%, 36.0%)  0 (0.0%, 16.1%)  ./stdio-common/./stdio-common/Xprintf_buffer_done.c:__printf_buffer_done
+
+<     56,063  (0.2%, 98.4%) 12 (0.6%,  7.7%) 11 (0.6%,  7.3%)      9,537  (0.1%, 99.3%) 148  (4.3%, 30.8%) 124 (10.4%, 11.2%)        73  (0.0%, 96.1%)   0  (0.0%, 36.0%)  0 (0.0%, 16.1%)  ./elf/./elf/dl-tunables.c:
+      54,920  (0.2%)         5 (0.2%)         5 (0.3%)             9,347  (0.1%)         93  (2.7%)         93  (7.8%)                6  (0.0%)          0                 0                  __GI___tunables_init
+
+<     48,830  (0.2%, 98.5%) 55 (2.7%, 10.3%) 55 (2.9%, 10.2%)     12,304  (0.1%, 99.4%)  12  (0.4%, 31.1%)   9  (0.8%, 12.0%)     8,044  (0.4%, 96.5%)   8  (0.5%, 36.5%)  1 (0.1%, 16.2%)  ./stdio-common/./stdio-common/vfscanf-internal.c:__vfscanf_internal
+
+<     43,695  (0.1%, 98.7%) 37 (1.8%, 12.1%) 31 (1.6%, 11.8%)     21,814  (0.1%, 99.5%)  15  (0.4%, 31.5%)   0  (0.0%, 12.0%)        14  (0.0%, 96.5%)   1  (0.1%, 36.5%)  1 (0.1%, 16.3%)  ???:
+      43,683  (0.1%)        35 (1.7%)        29 (1.5%)            21,812  (0.1%)         15  (0.4%)          0                       11  (0.0%)          1  (0.1%)         1 (0.1%)           ???
+
+<     37,721  (0.1%, 98.8%)  4 (0.2%, 12.3%)  4 (0.2%, 12.0%)        117  (0.0%, 99.5%)   0  (0.0%, 31.5%)   0  (0.0%, 12.0%)    12,455  (0.6%, 97.1%)   0  (0.0%, 36.5%)  0 (0.0%, 16.3%)  ./stdio-common/./stdio-common/printf-parse.h:
+      37,025  (0.1%)         3 (0.1%)         3 (0.2%)                 1  (0.0%)          0                  0                   12,339  (0.6%)          0                 0                  __printf_buffer
+
+<     32,800  (0.1%, 98.9%)  4 (0.2%, 12.5%)  4 (0.2%, 12.3%)      8,320  (0.1%, 99.6%) 594 (17.3%, 48.9%)   0  (0.0%, 12.0%)     3,200  (0.2%, 97.2%)   0  (0.0%, 36.5%)  0 (0.0%, 16.3%)  ./nptl/./nptl/pthread_barrier_wait.c:pthread_barrier_wait@@GLIBC_2.34
+
+--------------------------------------------------------------------------------
+-- Function:file summary
+--------------------------------------------------------------------------------
+  Ir_______________________ I1mr____________ ILmr____________ Dr_______________________ D1mr______________ DLmr___________ Dw______________________ D1mw______________ DLmw____________  function:file
+
+> 23,611,880 (78.0%, 78.0%)  3 (0.1%,  0.1%)  2 (0.1%,  0.1%) 13,581,360 (84.1%, 84.1%) 182  (5.3%,  5.3%)  0 (0.0%, 0.0%) 1,144,320 (55.3%, 55.3%) 289 (16.6%, 16.6%)  0 (0.0%,  0.0%)  get_quantidade_vizinho:/home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c
+
+>  3,545,517 (11.7%, 89.7%)  6 (0.3%,  0.4%)  6 (0.3%,  0.4%)  1,813,260 (11.2%, 95.3%) 684 (20.0%, 25.3%)  0 (0.0%, 0.0%)   413,076 (19.9%, 75.2%) 147  (8.4%, 25.0%)  0 (0.0%,  0.0%)  worker:/home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c
+
+>    880,613  (2.9%, 92.6%) 51 (2.5%,  2.9%) 44 (2.3%,  2.7%)    189,373  (1.2%, 96.5%)   7  (0.2%, 25.5%)  5 (0.4%, 0.4%)   180,999  (8.7%, 83.9%)  82  (4.7%, 29.7%) 80 (6.9%,  6.9%)  __printf_buffer:
+     432,178  (1.4%)        27 (1.3%)        20 (1.0%)            90,628  (0.6%)          0                 0                 61,712  (3.0%)          0                 0                  ./stdio-common/./stdio-common/vfprintf-process-arg.c
+     394,962  (1.3%)        20 (1.0%)        20 (1.0%)            98,744  (0.6%)          7  (0.2%)         5 (0.4%)         106,948  (5.2%)         82  (4.7%)        80 (6.9%)           ./stdio-common/./stdio-common/vfprintf-internal.c
+      37,025  (0.1%)         3 (0.1%)         3 (0.2%)                 1  (0.0%)          0                 0                 12,339  (0.6%)          0                 0                  ./stdio-common/./stdio-common/printf-parse.h
+
+>    393,311  (1.3%, 93.9%)  8 (0.4%,  3.3%)  8 (0.4%,  3.1%)    118,813  (0.7%, 97.2%)   0  (0.0%, 25.5%)  0 (0.0%, 0.4%)    77,844  (3.8%, 87.7%)   0  (0.0%, 29.7%)  0 (0.0%,  6.9%)  __vfprintf_internal:./stdio-common/./stdio-common/vfprintf-internal.c
+
+>    390,770  (1.3%, 95.2%)  3 (0.1%,  3.4%)  3 (0.2%,  3.3%)    111,058  (0.7%, 97.9%)   0  (0.0%, 25.5%)  0 (0.0%, 0.4%)    78,151  (3.8%, 91.5%)  16  (0.9%, 30.7%) 16 (1.4%,  8.3%)  __printf_buffer_write:
+     366,089  (1.2%)         3 (0.1%)         3 (0.2%)           111,058  (0.7%)          0                 0                 69,924  (3.4%)         16  (0.9%)        16 (1.4%)           ./stdio-common/./stdio-common/Xprintf_buffer_write.c
+
+>    156,294  (0.5%, 95.7%)  2 (0.1%,  3.5%)  2 (0.1%,  3.4%)     16,452  (0.1%, 98.0%)   2  (0.1%, 25.5%)  2 (0.2%, 0.6%)         0  (0.0%, 91.5%)   0  (0.0%, 30.7%)  0 (0.0%,  8.3%)  __strchrnul_avx2:./string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+
+>    147,505  (0.5%, 96.2%)  4 (0.2%,  3.7%)  4 (0.2%,  3.6%)     45,068  (0.3%, 98.3%)   0  (0.0%, 25.5%)  0 (0.0%, 0.6%)    24,582  (1.2%, 92.7%)   0  (0.0%, 30.7%)  0 (0.0%,  8.3%)  __printf_buffer_to_file_done:
+     147,500  (0.5%)         3 (0.1%)         3 (0.2%)            45,068  (0.3%)          0                 0                 24,582  (1.2%)          0                 0                  ./stdio-common/./stdio-common/printf_buffer_to_file.c
+
+>    131,536  (0.4%, 96.6%)  3 (0.1%,  3.9%)  3 (0.2%,  3.8%)     16,492  (0.1%, 98.4%)   0  (0.0%, 25.5%)  0 (0.0%, 0.6%)     8,264  (0.4%, 93.1%)  63  (3.6%, 34.3%) 63 (5.5%, 13.8%)  __memcpy_avx_unaligned_erms:./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+
+>    110,592  (0.4%, 97.0%)  4 (0.2%,  4.1%)  4 (0.2%,  4.0%)     20,480  (0.1%, 98.5%)   0  (0.0%, 25.5%)  0 (0.0%, 0.6%)    45,056  (2.2%, 95.2%)   0  (0.0%, 34.3%)  0 (0.0%, 13.8%)  fprintf:./stdio-common/./stdio-common/fprintf.c
+
+>    103,920  (0.3%, 97.4%)  4 (0.2%,  4.3%)  4 (0.2%,  4.2%)      8,304  (0.1%, 98.6%)   1  (0.0%, 25.6%)  1 (0.1%, 0.7%)     4,192  (0.2%, 95.4%)   0  (0.0%, 34.3%)  0 (0.0%, 13.8%)  _itoa_word:./stdio-common/./stdio-common/_itoa.c
+
+>     88,528  (0.3%, 97.6%) 16 (0.8%,  5.0%) 14 (0.7%,  4.9%)     37,777  (0.2%, 98.8%)  23  (0.7%, 26.2%)  0 (0.0%, 0.7%)     4,421  (0.2%, 95.7%)   2  (0.1%, 34.4%)  0 (0.0%, 13.8%)  main:/home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c
+
+>     78,147  (0.3%, 97.9%)  3 (0.1%,  5.2%)  2 (0.1%,  5.0%)     20,565  (0.1%, 98.9%)   0  (0.0%, 26.2%)  0 (0.0%, 0.7%)         0  (0.0%, 95.7%)   0  (0.0%, 34.4%)  0 (0.0%, 13.8%)  __printf_buffer_done:./stdio-common/./stdio-common/Xprintf_buffer_done.c
+
+>     61,199  (0.2%, 98.1%)  6 (0.3%,  5.5%)  6 (0.3%,  5.3%)     10,558  (0.1%, 99.0%)  94  (2.7%, 29.0%) 94 (7.9%, 8.5%)         6  (0.0%, 95.7%)   0  (0.0%, 34.4%)  0 (0.0%, 13.8%)  __GI___tunables_init:
+      54,920  (0.2%)         5 (0.2%)         5 (0.3%)             9,347  (0.1%)         93  (2.7%)        93 (7.8%)               6  (0.0%)          0                 0                  ./elf/./elf/dl-tunables.c
+
+>     54,847  (0.2%, 98.3%)  2 (0.1%,  5.6%)  2 (0.1%,  5.4%)     16,876  (0.1%, 99.1%)   0  (0.0%, 29.0%)  0 (0.0%, 8.5%)    12,657  (0.6%, 96.3%)   0  (0.0%, 34.4%)  0 (0.0%, 13.8%)  __libc_cleanup_push_defer:./nptl/./nptl/libc-cleanup.c
+
+>     51,382  (0.2%, 98.5%) 57 (2.8%,  8.3%) 57 (3.0%,  8.4%)     12,652  (0.1%, 99.2%)  12  (0.4%, 29.3%)  9 (0.8%, 9.3%)     8,740  (0.4%, 96.7%)  10  (0.6%, 35.0%)  1 (0.1%, 13.9%)  __vfscanf_internal:
+      48,830  (0.2%)        55 (2.7%)        55 (2.9%)            12,304  (0.1%)         12  (0.4%)         9 (0.8%)           8,044  (0.4%)          8  (0.5%)         1 (0.1%)           ./stdio-common/./stdio-common/vfscanf-internal.c
+
+>     45,102  (0.1%, 98.6%)  1 (0.0%,  8.4%)  1 (0.1%,  8.5%)     16,400  (0.1%, 99.3%)   0  (0.0%, 29.3%)  0 (0.0%, 9.3%)     8,200  (0.4%, 97.1%)   0  (0.0%, 35.0%)  0 (0.0%, 13.9%)  __printf_buffer_to_file_switch:./stdio-common/./stdio-common/printf_buffer_to_file.c
+
+>     43,683  (0.1%, 98.7%) 35 (1.7%, 10.1%) 29 (1.5%, 10.0%)     21,812  (0.1%, 99.4%)  15  (0.4%, 29.8%)  0 (0.0%, 9.3%)        11  (0.0%, 97.1%)   1  (0.1%, 35.0%)  1 (0.1%, 14.0%)  ???:???
+
+>     40,960  (0.1%, 98.9%)  6 (0.3%, 10.4%)  6 (0.3%, 10.3%)      8,960  (0.1%, 99.5%) 594 (17.3%, 47.1%)  0 (0.0%, 9.3%)     3,200  (0.2%, 97.2%)   0  (0.0%, 35.0%)  0 (0.0%, 14.0%)  pthread_barrier_wait@@GLIBC_2.34:
+      32,800  (0.1%)         4 (0.2%)         4 (0.2%)             8,320  (0.1%)        594 (17.3%)         0                  3,200  (0.2%)          0                 0                  ./nptl/./nptl/pthread_barrier_wait.c
+
+>     37,971  (0.1%, 99.0%)  1 (0.0%, 10.4%)  1 (0.1%, 10.4%)     21,095  (0.1%, 99.6%)   0  (0.0%, 47.1%)  0 (0.0%, 9.3%)     4,219  (0.2%, 97.4%)   0  (0.0%, 35.0%)  0 (0.0%, 14.0%)  __libc_cleanup_pop_restore:./nptl/./nptl/libc-cleanup.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./elf/./elf/dl-tunables.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./elf/./elf/dl-tunables.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./nptl/./nptl/libc-cleanup.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./nptl/./nptl/libc-cleanup.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./nptl/./nptl/pthread_barrier_wait.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./nptl/./nptl/pthread_barrier_wait.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/Xprintf_buffer_done.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/Xprintf_buffer_done.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/Xprintf_buffer_write.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/Xprintf_buffer_write.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/_itoa.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/_itoa.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/fprintf.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/fprintf.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/printf-parse.h
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/printf-parse.h
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/printf_buffer_to_file.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/printf_buffer_to_file.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/vfprintf-internal.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/vfprintf-internal.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/vfprintf-process-arg.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/vfprintf-process-arg.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./stdio-common/./stdio-common/vfscanf-internal.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./stdio-common/./stdio-common/vfscanf-internal.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+
+--------------------------------------------------------------------------------
+-- Annotated source file: /home/arthurdetomi/Documents/UFSJ-Graduacao/UFSJ_2026_2/Computacao_Paralela/TP2/paralelo/src/jogo_da_vida_paralelo.c
+--------------------------------------------------------------------------------
+Ir_______________ I1mr____ ILmr____ Dr_______________ D1mr_______ DLmr Dw_____________ D1mw_______ DLmw 
+
+-- line 23 ----------------------------------------
+        .         .        .                .           .            .       .           .            .  
+        .         .        .                .           .            .       .           .            .  typedef struct {
+        .         .        .                .           .            .       .           .            .    int id;
+        .         .        .                .           .            .       .           .            .    int inicio;
+        .         .        .                .           .            .       .           .            .    int fim;
+        .         .        .                .           .            .       .           .            .    Simulacao *simulacao;
+        .         .        .                .           .            .       .           .            .  } ThreadArgs;
+        .         .        .                .           .            .       .           .            .  
+  491,520  (1.6%) 1 (0.0%) 0                0           0            0 327,680 (15.8%) 289 (16.6%)    0  int get_quantidade_vizinho(char **mundo, int linha, int coluna) {
+   81,920  (0.3%) 0        0                0           0            0  81,920  (4.0%)   0            0    const int LIMITE = 3;
+        .         .        .                .           .            .       .           .            .  
+  245,760  (0.8%) 0        0           81,920  (0.5%)   0            0  81,920  (4.0%)   0            0    int pos_linha = linha - 1;
+        .         .        .                .           .            .       .           .            .  
+   81,920  (0.3%) 0        0                0           0            0  81,920  (4.0%)   0            0    int qtd_vizinhos = 0;
+        .         .        .                .           .            .       .           .            .  
+1,468,160  (4.8%) 0        0          897,280  (5.6%)   0            0  81,920  (4.0%)   0            0    for (int i = 0; i < LIMITE; i++) {
+  737,280  (2.4%) 1 (0.0%) 1 (0.1%)   245,760  (1.5%)   0            0 245,760 (11.9%)   0            0      int pos_coluna = coluna - 1;
+        .         .        .                .           .            .       .           .            .  
+  491,520  (1.6%) 0        0          245,760  (1.5%)   0            0       0           0            0      if (pos_linha < 0) {
+    1,280  (0.0%) 0        0            1,280  (0.0%)   0            0       0           0            0        pos_linha++;
+    1,280  (0.0%) 0        0                0           0            0       0           0            0        continue;
+        .         .        .                .           .            .       .           .            .      }
+        .         .        .                .           .            .       .           .            .  
+  733,440  (2.4%) 0        0          488,960  (3.0%)   0            0       0           0            0      if (pos_linha >= L) {
+    1,280  (0.0%) 0        0                0           0            0       0           0            0        break;
+        .         .        .                .           .            .       .           .            .      }
+        .         .        .                .           .            .       .           .            .  
+4,134,400 (13.7%) 0        0        2,675,200 (16.6%)   0            0 243,200 (11.7%)   0            0      for (int j = 0; j < LIMITE; j++) {
+2,926,080  (9.7%) 0        0        1,950,720 (12.1%)   0            0       0           0            0        if (pos_linha == linha && pos_coluna == coluna) {
+   81,920  (0.3%) 0        0           81,920  (0.5%)   0            0       0           0            0          pos_coluna++;
+   81,920  (0.3%) 0        0                0           0            0       0           0            0          continue;
+        .         .        .                .           .            .       .           .            .        }
+        .         .        .                .           .            .       .           .            .  
+3,227,000 (10.7%) 1 (0.0%) 1 (0.1%) 1,935,440 (12.0%)   0            0       0           0            0        if (pos_coluna < 0 || pos_coluna >= C) {
+    7,600  (0.0%) 0        0            7,600  (0.0%)   0            0       0           0            0          pos_coluna++;
+    7,600  (0.0%) 0        0                0           0            0       0           0            0          continue;
+        .         .        .                .           .            .       .           .            .        }
+        .         .        .                .           .            .       .           .            .  
+7,680,960 (25.4%) 0        0        3,840,480 (23.8%) 182  (5.3%)    0       0           0            0        qtd_vizinhos += mundo[pos_linha][pos_coluna];
+        .         .        .                .           .            .       .           .            .  
+  640,080  (2.1%) 0        0          640,080  (4.0%)   0            0       0           0            0        pos_coluna++;
+        .         .        .                .           .            .       .           .            .      }
+        .         .        .                .           .            .       .           .            .  
+  243,200  (0.8%) 0        0          243,200  (1.5%)   0            0       0           0            0      pos_linha++;
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+   81,920  (0.3%) 0        0           81,920  (0.5%)   0            0       0           0            0    return qtd_vizinhos;
+  163,840  (0.5%) 0        0          163,840  (1.0%)   0            0       0           0            0  }
+        .         .        .                .           .            .       .           .            .  
+       80  (0.0%) 1 (0.0%) 1 (0.1%)         0           0            0      32  (0.0%)   0            0  void *worker(void *arg) {
+       32  (0.0%) 1 (0.0%) 1 (0.1%)        16  (0.0%)   0            0      16  (0.0%)   0            0    ThreadArgs *threads_args = (ThreadArgs *)arg;
+       48  (0.0%) 0        0               32  (0.0%)   7  (0.2%)    0      16  (0.0%)   0            0    Simulacao *simulacao = threads_args->simulacao;
+        .         .        .                .           .            .       .           .            .  
+       48  (0.0%) 0        0               32  (0.0%)   1  (0.0%)    0      16  (0.0%)   0            0    int inicio = threads_args->inicio;
+       48  (0.0%) 0        0               32  (0.0%)   0            0      16  (0.0%)   0            0    int fim = threads_args->fim;
+        .         .        .                .           .            .       .           .            .  
+    1,360  (0.0%) 0        0              992  (0.0%) 305  (8.9%)    0      16  (0.0%)   0            0    for (int geracao = 0; geracao < N_GEN; geracao++) {
+        .         .        .                .           .            .       .           .            .  
+    7,040  (0.0%) 2 (0.1%) 2 (0.1%)     4,800  (0.0%)   0            0     320  (0.0%)   0            0      for (int i = inicio; i < fim; i++) {
+  334,080  (1.1%) 1 (0.0%) 1 (0.1%)   248,320  (1.5%)   0            0   1,280  (0.1%)   0            0        for (int j = 0; j < C; j++) {
+        .         .        .                .           .            .       .           .            .          int quantidade_vizinhos =
+  655,360  (2.2%) 0        0          327,680  (2.0%)   0            0 163,840  (7.9%)   0            0              get_quantidade_vizinho(simulacao->mundo_anterior, i, j);
+        .         .        .                .           .            .       .           .            .  
+1,064,960  (3.5%) 1 (0.0%) 1 (0.1%)   491,520  (3.0%)   0            0  81,920  (4.0%)   0            0          int celula = simulacao->mundo_anterior[i][j];
+        .         .        .                .           .            .       .           .            .  
+  163,840  (0.5%) 0        0           81,920  (0.5%)   0            0  81,920  (4.0%)   0            0          int proximo_estado = celula;
+        .         .        .                .           .            .       .           .            .  
+        .         .        .                .           .            .       .           .            .          // Se a celula é 0 ela ta morta
+  163,840  (0.5%) 0        0           81,920  (0.5%)   0            0       0           0            0          if (celula == MORTA) {
+        .         .        .                .           .            .       .           .            .            // Se uma célula morta possui exatamente três vizinhas vivas, ela vira
+        .         .        .                .           .            .       .           .            .            // uma célula viva;
+  161,108  (0.5%) 0        0           80,554  (0.5%)   0            0       0           0            0            if (quantidade_vizinhos == 3) {
+    1,082  (0.0%) 0        0                0           0            0     541  (0.0%)   0            0              proximo_estado = VIVA;
+        .         .        .                .           .            .       .           .            .            }
+        .         .        .                .           .            .       .           .            .          } else {
+        .         .        .                .           .            .       .           .            .            /*
+        .         .        .                .           .            .       .           .            .            se a celula ta viva faça:
+        .         .        .                .           .            .       .           .            .            Se uma célula viva possui menos que duas vizinhas vivas, ela morre;
+        .         .        .                .           .            .       .           .            .        Se uma célula viva possui mais que três vizinhas vivas,
+        .         .        .                .           .            .       .           .            .            ela morre.*/
+        .         .        .                .           .            .       .           .            .  
+    4,940  (0.0%) 0        0            2,470  (0.0%)   0            0       0           0            0            if (quantidade_vizinhos < 2 || quantidade_vizinhos > 3) {
+      523  (0.0%) 0        0                0           0            0     523  (0.0%)   0            0              proximo_estado = MORTA;
+        .         .        .                .           .            .       .           .            .            }
+        .         .        .                .           .            .       .           .            .          }
+        .         .        .                .           .            .       .           .            .  
+  983,040  (3.2%) 0        0          491,520  (3.0%)   2  (0.1%)    0  81,920  (4.0%) 147  (8.4%)    0          simulacao->mundo_novo[i][j] = proximo_estado;
+        .         .        .                .           .            .       .           .            .        }
+        .         .        .                .           .            .       .           .            .      }
+        .         .        .                .           .            .       .           .            .  
+    1,280  (0.0%) 0        0              320  (0.0%)   0            0     320  (0.0%)   0            0      pthread_barrier_wait(&simulacao->barreira);
+        .         .        .                .           .            .       .           .            .  
+    1,280  (0.0%) 0        0              640  (0.0%) 354 (10.3%)    0       0           0            0      if (threads_args->id == 0) {
+       60  (0.0%) 0        0               40  (0.0%)   0            0      20  (0.0%)   0            0        char **temp = simulacao->mundo_anterior;
+       80  (0.0%) 0        0               60  (0.0%)   0            0      20  (0.0%)   0            0        simulacao->mundo_anterior = simulacao->mundo_novo;
+       60  (0.0%) 0        0               40  (0.0%)   0            0      20  (0.0%)   0            0        simulacao->mundo_novo = temp;
+        .         .        .                .           .            .       .           .            .      }
+        .         .        .                .           .            .       .           .            .  
+    1,280  (0.0%) 0        0              320  (0.0%)   0            0     320  (0.0%)   0            0      pthread_barrier_wait(&simulacao->barreira);
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+       16  (0.0%) 0        0                0           0            0       0           0            0    return NULL;
+       32  (0.0%) 0        0               32  (0.0%)  15  (0.4%)    0       0           0            0  }
+        .         .        .                .           .            .       .           .            .  
+       12  (0.0%) 2 (0.1%) 2 (0.1%)         1  (0.0%)   0            0       5  (0.0%)   0            0  char **aplicar_jogo_da_vida(char **mundo, int n_threads) {
+        .         .        .                .           .            .       .           .            .  
+       35  (0.0%) 2 (0.1%) 2 (0.1%)         2  (0.0%)   0            0       2  (0.0%)   0            0    pthread_t threads[n_threads];
+        .         .        .                .           .            .       .           .            .  
+       66  (0.0%) 4 (0.2%) 4 (0.2%)         2  (0.0%)   0            0       2  (0.0%)   0            0    ThreadArgs threads_args[n_threads];
+        .         .        .                .           .            .       .           .            .  
+        4  (0.0%) 1 (0.0%) 1 (0.1%)         2  (0.0%)   0            0       1  (0.0%)   0            0    const int TAM_POR_THREAD = L / n_threads;
+        .         .        .                .           .            .       .           .            .  
+        4  (0.0%) 0        0                2  (0.0%)   0            0       1  (0.0%)   0            0    int resto = L % n_threads;
+        .         .        .                .           .            .       .           .            .  
+       35  (0.0%) 3 (0.1%) 3 (0.2%)         2  (0.0%)   0            0       2  (0.0%)   0            0    int sizes[n_threads];
+        .         .        .                .           .            .       .           .            .  
+       69  (0.0%) 0        0               50  (0.0%)   0            0       1  (0.0%)   0            0    for (int i = 0; i < n_threads; i++) {
+       80  (0.0%) 0        0               48  (0.0%)   0            0      16  (0.0%)   0            0      sizes[i] = TAM_POR_THREAD;
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+        2  (0.0%) 1 (0.0%) 1 (0.1%)         1  (0.0%)   0            0       0           0            0    if (resto > 0) {
+        .         .        .                .           .            .       .           .            .      for (int i = 0; i < resto; i++) {
+        .         .        .                .           .            .       .           .            .        sizes[i] += 1;
+        .         .        .                .           .            .       .           .            .      }
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+        .         .        .                .           .            .       .           .            .    Simulacao simulacao;
+        .         .        .                .           .            .       .           .            .  
+        2  (0.0%) 1 (0.0%) 1 (0.1%)         1  (0.0%)   0            0       1  (0.0%)   0            0    simulacao.mundo_anterior = mundo;
+        6  (0.0%) 0        0                2  (0.0%)   0            0       2  (0.0%)   0            0    simulacao.mundo_novo = criar_matriz(L, C);
+        .         .        .                .           .            .       .           .            .  
+        7  (0.0%) 1 (0.0%) 1 (0.1%)         1  (0.0%)   0            0       1  (0.0%)   0            0    pthread_barrier_init(&simulacao.barreira, NULL, n_threads);
+        .         .        .                .           .            .       .           .            .  
+        2  (0.0%) 0        0                1  (0.0%)   0            0       1  (0.0%)   0            0    threads_args[0].id = 0;
+        2  (0.0%) 0        0                1  (0.0%)   0            0       1  (0.0%)   0            0    threads_args[0].inicio = 0;
+        4  (0.0%) 0        0                3  (0.0%)   0            0       1  (0.0%)   0            0    threads_args[0].fim = sizes[0];
+        3  (0.0%) 0        0                1  (0.0%)   0            0       1  (0.0%)   0            0    threads_args[0].simulacao = &simulacao;
+        .         .        .                .           .            .       .           .            .  
+       65  (0.0%) 3 (0.1%) 3 (0.2%)        47  (0.0%)   0            0       1  (0.0%)   0            0    for (int i = 1; i < n_threads; i++) {
+      150  (0.0%) 0        0               45  (0.0%)   0            0      15  (0.0%)   0            0      threads_args[i].id = i;
+      315  (0.0%) 1 (0.0%) 1 (0.1%)        75  (0.0%)   0            0      15  (0.0%)   0            0      threads_args[i].inicio = threads_args[i - 1].fim;
+      375  (0.0%) 1 (0.0%) 1 (0.1%)       120  (0.0%)   0            0      15  (0.0%)   1  (0.1%)    0      threads_args[i].fim = threads_args[i].inicio + sizes[i];
+      165  (0.0%) 0        0               30  (0.0%)   0            0      15  (0.0%)   0            0      threads_args[i].simulacao = &simulacao;
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+       69  (0.0%) 1 (0.0%) 1 (0.1%)        50  (0.0%)   0            0       1  (0.0%)   0            0    for (int i = 0; i < n_threads; i++) {
+      288  (0.0%) 0        0               64  (0.0%)   0            0      16  (0.0%)   0            0      pthread_create(&threads[i], NULL, worker, &threads_args[i]);
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+       69  (0.0%) 1 (0.0%) 1 (0.1%)        50  (0.0%)   1  (0.0%)    0       1  (0.0%)   0            0    for (int i = 0; i < n_threads; i++) {
+      112  (0.0%) 0        0               48  (0.0%)   2  (0.1%)    0      16  (0.0%)   0            0      pthread_join(threads[i], NULL);
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+        5  (0.0%) 0        0                2  (0.0%)   0            0       1  (0.0%)   0            0    liberar_matriz(simulacao.mundo_novo, L);
+        4  (0.0%) 0        0                0           0            0       1  (0.0%)   0            0    pthread_barrier_destroy(&simulacao.barreira);
+        .         .        .                .           .            .       .           .            .  
+        2  (0.0%) 0        0                1  (0.0%)   0            0       0           0            0    return simulacao.mundo_anterior;
+        6  (0.0%) 0        0                5  (0.0%)   1  (0.0%)    0       0           0            0  }
+        .         .        .                .           .            .       .           .            .  
+        9  (0.0%) 2 (0.1%) 2 (0.1%)         1  (0.0%)   0            0       4  (0.0%)   1  (0.1%)    0  int main(int argc, char *argv[]) {
+        2  (0.0%) 0        0                1  (0.0%)   0            0       0           0            0    if (argc != 2) {
+        .         .        .                .           .            .       .           .            .      printf("Faltou passar a quantidade [N] de threads!\n");
+        .         .        .                .           .            .       .           .            .      return 1;
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+        6  (0.0%) 1 (0.0%) 1 (0.1%)         2  (0.0%)   0            0       2  (0.0%)   0            0    int n_threads = atoi(argv[1]);
+        .         .        .                .           .            .       .           .            .  
+        2  (0.0%) 0        0                1  (0.0%)   0            0       0           0            0    if (n_threads <= 0) {
+        .         .        .                .           .            .       .           .            .      printf("A quantidade de threads deve ser positiva!\n");
+        .         .        .                .           .            .       .           .            .      return 1;
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+        6  (0.0%) 1 (0.0%) 1 (0.1%)         0           0            0       2  (0.0%)   1  (0.1%)    0    FILE *entrada_fp = fopen("input/entrada.txt", "r");
+        .         .        .                .           .            .       .           .            .  
+        7  (0.0%) 1 (0.0%) 1 (0.1%)         1  (0.0%)   0            0       1  (0.0%)   0            0    fscanf(entrada_fp, "%d", &N_GEN);
+        7  (0.0%) 0        0                1  (0.0%)   0            0       1  (0.0%)   0            0    fscanf(entrada_fp, "%d", &L);
+        7  (0.0%) 1 (0.0%) 1 (0.1%)         1  (0.0%)   0            0       1  (0.0%)   0            0    fscanf(entrada_fp, "%d", &C);
+        7  (0.0%) 0        0                1  (0.0%)   0            0       1  (0.0%)   0            0    fscanf(entrada_fp, "%d", &N);
+        .         .        .                .           .            .       .           .            .  
+        6  (0.0%) 1 (0.0%) 1 (0.1%)         2  (0.0%)   0            0       2  (0.0%)   0            0    char **mundo = criar_matriz(L, C);
+        .         .        .                .           .            .       .           .            .  
+      229  (0.0%) 1 (0.0%) 1 (0.1%)       170  (0.0%)   0            0       1  (0.0%)   0            0    for (int i = 0; i < N; i++) {
+        .         .        .                .           .            .       .           .            .      int l_aux, c_aux;
+        .         .        .                .           .            .       .           .            .  
+      392  (0.0%) 1 (0.0%) 1 (0.1%)        56  (0.0%)   0            0      56  (0.0%)   0            0      fscanf(entrada_fp, "%d", &l_aux);
+      392  (0.0%) 0        0               56  (0.0%)   0            0      56  (0.0%)   0            0      fscanf(entrada_fp, "%d", &c_aux);
+        .         .        .                .           .            .       .           .            .  
+      560  (0.0%) 0        0              224  (0.0%)   0            0      56  (0.0%)   0            0      mundo[l_aux][c_aux] = VIVA;
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+        3  (0.0%) 0        0                1  (0.0%)   0            0       1  (0.0%)   0            0    fclose(entrada_fp);
+        1  (0.0%) 1 (0.0%) 1 (0.1%)         0           0            0       1  (0.0%)   0            0    entrada_fp = NULL;
+        .         .        .                .           .            .       .           .            .  
+        .         .        .                .           .            .       .           .            .    Temporizador tempo_total;
+        3  (0.0%) 0        0                0           0            0       1  (0.0%)   0            0    iniciarTemporizador(&tempo_total);
+        .         .        .                .           .            .       .           .            .  
+        6  (0.0%) 1 (0.0%) 0                2  (0.0%)   0            0       2  (0.0%)   0            0    char **mundo_final = aplicar_jogo_da_vida(mundo, n_threads);
+        .         .        .                .           .            .       .           .            .  
+        3  (0.0%) 1 (0.0%) 1 (0.1%)         0           0            0       1  (0.0%)   0            0    finalizarTemporizador(&tempo_total);
+        3  (0.0%) 0        0                0           0            0       1  (0.0%)   0            0    printf("Tempo total de execução:\n");
+        3  (0.0%) 0        0                0           0            0       1  (0.0%)   0            0    imprimirTempos(&tempo_total);
+        .         .        .                .           .            .       .           .            .  
+        6  (0.0%) 1 (0.0%) 1 (0.1%)         0           0            0       2  (0.0%)   0            0    FILE *saida_fp = fopen("output/saida.txt", "w");
+        .         .        .                .           .            .       .           .            .  
+      261  (0.0%) 1 (0.0%) 1 (0.1%)       194  (0.0%)   0            0       1  (0.0%)   0            0    for (int i = 0; i < L; i++) {
+   16,704  (0.1%) 1 (0.0%) 1 (0.1%)    12,416  (0.1%)   0            0      64  (0.0%)   0            0      for (int j = 0; j < C; j++) {
+   69,632  (0.2%) 0        0           24,576  (0.2%)  22  (0.6%)    0   4,096  (0.2%)   0            0        fprintf(saida_fp, "%d ", mundo_final[i][j]);
+        .         .        .                .           .            .       .           .            .      }
+        .         .        .                .           .            .       .           .            .  
+      256  (0.0%) 0        0               64  (0.0%)   0            0      64  (0.0%)   0            0      fprintf(saida_fp, "\n");
+        .         .        .                .           .            .       .           .            .    }
+        .         .        .                .           .            .       .           .            .  
+        5  (0.0%) 1 (0.0%) 0                2  (0.0%)   0            0       1  (0.0%)   0            0    liberar_matriz(mundo_final, L);
+        .         .        .                .           .            .       .           .            .  
+        3  (0.0%) 0        0                1  (0.0%)   0            0       1  (0.0%)   0            0    fclose(saida_fp);
+        1  (0.0%) 0        0                0           0            0       1  (0.0%)   0            0    saida_fp = NULL;
+        .         .        .                .           .            .       .           .            .  
+        1  (0.0%) 0        0                0           0            0       0           0            0    return 0;
+        5  (0.0%) 0        0                4  (0.0%)   1  (0.0%)    0       0           0            0  
+
+--------------------------------------------------------------------------------
+-- Annotation summary
+--------------------------------------------------------------------------------
+Ir________________ I1mr_________ ILmr_________ Dr________________ D1mr_________ DLmr_________ Dw_______________ D1mw_________ DLmw_______ 
+
+27,247,883 (90.0%)    47  (2.3%)    44  (2.3%) 15,433,054 (95.6%)   893 (26.1%)     0         1,561,952 (75.4%)   439 (25.2%)   0            annotated: files known & above threshold & readable, line numbers known
+         0             0             0                  0             0             0                 0             0           0            annotated: files known & above threshold & readable, line numbers unknown
+         0             0             0                  0             0             0                 0             0           0          unannotated: files known & above threshold & two or more non-identical
+ 2,649,065  (8.8%)   174  (8.4%)   159  (8.3%)    631,424  (3.9%)   767 (22.4%)   143 (12.0%)   451,580 (21.8%)   196 (11.3%) 187 (16.2%)  unannotated: files known & above threshold & unreadable 
+   333,189  (1.1%) 1,802 (87.5%) 1,675 (87.7%)     65,411  (0.4%) 1,752 (51.1%) 1,051 (88.0%)    57,301  (2.8%) 1,106 (63.5%) 966 (83.7%)  unannotated: files known & below threshold
+    43,695  (0.1%)    37  (1.8%)    31  (1.6%)     21,814  (0.1%)    15  (0.4%)     0                14  (0.0%)     1  (0.1%)   1  (0.1%)  unannotated: files unknown
+
