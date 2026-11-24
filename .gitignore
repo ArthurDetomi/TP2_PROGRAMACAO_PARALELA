@@ -1,1 +1,3 @@
-.venv
+jogo_da_vida_paralelo
+jogo_da_vida_linear
+*.o
