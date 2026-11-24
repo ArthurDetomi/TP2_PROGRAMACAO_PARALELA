@@ -180,8 +180,8 @@ char **aplicar_jogo_da_vida(char **mundo, int n_threads) {
 }
 
 int main(int argc, char *argv[]) {
-  if (argc != 2) {
-    printf("Faltou passar a quantidade [N] de threads!\n");
+  if (argc != 3) {
+    printf("Faltou passar a quantidade [N] de threads e o arquivo de entrada!\n");
     return 1;
   }
 
@@ -192,7 +192,8 @@ int main(int argc, char *argv[]) {
     return 1;
   }
 
-  FILE *entrada_fp = fopen("input/entrada.txt", "r");
+
+  FILE *entrada_fp = fopen(argv[2], "r");
 
   fscanf(entrada_fp, "%d", &N_GEN);
   fscanf(entrada_fp, "%d", &L);
